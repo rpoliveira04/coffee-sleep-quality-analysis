@@ -1,0 +1,50 @@
+{
+  "model": "Decision Tree",
+  "target": "Sleep_Quality",
+  "classes": [
+    "Excellent",
+    "Fair",
+    "Good",
+    "Poor"
+  ],
+  "input_columns": [
+    "Caffeine_mg",
+    "Sleep_Hours",
+    "Heart_Rate",
+    "Physical_Activity_Hours",
+    "Smoking",
+    "Alcohol_Consumption",
+    "Gender",
+    "Country",
+    "Stress_Level",
+    "Health_Issues",
+    "Occupation",
+    "Age_Group",
+    "BMI_Category"
+  ],
+  "best_params": {
+    "model__class_weight": "balanced",
+    "model__criterion": "gini",
+    "model__max_depth": 5,
+    "model__min_samples_leaf": 5
+  },
+  "cv_macro_f1": 0.9920057568369129,
+  "test_metrics": {
+    "Accuracy": 0.9875,
+    "Macro-F1": 0.9860627594539952,
+    "Balanced Accuracy": 0.9930506304176516
+  },
+  "seed": 42,
+  "dropped_columns": [
+    "ID",
+    "Coffee_Consumer",
+    "Age",
+    "BMI",
+    "Coffee_Intake"
+  ],
+  "test_limitation": "Previously inspected for feature selection",
+  "derived_features": {
+    "Age_Group": "Adolescent 10\u201319; Adult 20\u201359; Older Adult 60+",
+    "BMI_Category": "Adult WHO categories; older adult SISVAN categories; adolescent category Not Assessed; numeric BMI removed after derivation"
+  }
+}
